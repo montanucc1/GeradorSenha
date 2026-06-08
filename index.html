@@ -1,1 +1,40 @@
-
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gerador de Senhas</title>
+</head>
+<body>
+  <main class="caixa"> 
+<h1>Gerador de Senhas</h1>
+<input type="text" id="senha" readonly placeholder="senha gerada!">
+<br>
+<label for="quantidade">Quantidade de Caracteres</label>
+<br>
+<input type="number" id="quantidade" value="8" min="1">
+<label >
+    Letras Minúsculas
+    <input type="checkbox" id="minusculas" checked>
+    <label>
+        Letras Maiúsculas
+        <input type="checkbox" id="maiusculas" checked>
+    </label>
+</label>
+<br>
+<label>
+    Números
+    <input type="checkbox" id="numeros">
+</label> <br>
+<label>
+    Caracteres Especiais
+    <input type="checkbox" id="especiais">
+</label>
+<br>
+<button onclick="criarSenha()">Criar Senha</button>
+<br>
+<button onclick="limparSenha()">Limpara Senha</button>
+  </main> 
+  <script src="script.js"></script> 
+</body>
+</html>
